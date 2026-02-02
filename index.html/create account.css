@@ -1,0 +1,69 @@
+.container{
+    background-color: rgb(242,240,238);
+    height: 100vh;
+    margin: 0%;
+    width: 100%;
+    padding: 50px;
+    display: flex;
+    overflow: hidden;
+    justify-content: center;
+}
+.box{
+    background-color: white;
+    width: 500px;
+    height: 550px;
+    padding: 30px;
+    border-radius: 10px;
+}
+input{
+    height: 30px;
+    width: 100%;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    border-width: 0.5px;
+    
+}
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.flex2{
+    display: flex;
+    justify-content: space-between;
+     height: 30px;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    gap: 190px;
+    
+}
+h3{
+    font-weight: lighter;
+}
+
+.Company{
+    border-radius: 5px;
+    
+}
+button{
+    color: white;
+    background-color: blue;
+    width: 100%;
+    font-weight: bold;
+    border: none;
+    height: 30px;
+    border-radius: 5px;
+}
+button:hover{
+    background-color: rgb(68, 68, 133);
+    transition: 0s;
+}
+a{
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+@media screen {
+    
+}
